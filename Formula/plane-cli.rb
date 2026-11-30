@@ -6,22 +6,22 @@ class PlaneCli < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/foae/plane-cli/releases/download/v1.1.1/plane-cli_1.1.1_darwin_arm64.tar.gz"
-      sha256 "2586cf2730d395d2b7096de8370657261b3ee1f99f27c9504da9f99200a27740"
+      url "https://github.com/foae/plane-cli/releases/download/v1.1.3/plane-cli_1.1.3_darwin_arm64.tar.gz"
+      sha256 "a52cea02674ab8687b9580c2d805814ad2792f529e3a25de8ac3daf1243c379e"
     end
     on_intel do
-      url "https://github.com/foae/plane-cli/releases/download/v1.1.1/plane-cli_1.1.1_darwin_amd64.tar.gz"
-      sha256 "54a04d3c6db6041eee6aafa52f9e461a8ae2bf5c378474d331585caad1c7aa50"
+      url "https://github.com/foae/plane-cli/releases/download/v1.1.3/plane-cli_1.1.3_darwin_amd64.tar.gz"
+      sha256 "916f12fb47e1de3498f9478f21a8ce34c9a6b0a1e9d774d5888ed599b91d719d"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/foae/plane-cli/releases/download/v1.1.1/plane-cli_1.1.1_linux_arm64.tar.gz"
-      sha256 "c4d0385e843836a9b61186d518dd3f20b73a82fbfa2088e8d6fad5d2aaa0f6fb"
+      url "https://github.com/foae/plane-cli/releases/download/v1.1.3/plane-cli_1.1.3_linux_arm64.tar.gz"
+      sha256 "6333df507bb36443926d3967d224aa9d9c18706c83b667012ab4cacb098bee7a"
     end
     on_intel do
-      url "https://github.com/foae/plane-cli/releases/download/v1.1.1/plane-cli_1.1.1_linux_amd64.tar.gz"
-      sha256 "656a78e3186b2cb75e0c7582462cfb0a24a31d451017e4fb4465e613b92332f5"
+      url "https://github.com/foae/plane-cli/releases/download/v1.1.3/plane-cli_1.1.3_linux_amd64.tar.gz"
+      sha256 "3854ab99848f4312c756ce5a091f296d426494f3cb21c56e1d09b301afc1b48d"
     end
   end
 
